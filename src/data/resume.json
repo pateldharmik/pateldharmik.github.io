@@ -6,7 +6,7 @@
         "phone": "+1 (647) 937-5608",
         "location": "ON, Canada",
         "linkedin": "www.linkedin.com/in/dharmikbhaipatel",
-        "summary": "I'm a Java Full Stack Developer with 6+ years of experience building scalable enterprise applications. I specialize in Spring Boot, microservices, and cloud technologies like AWS and Azure.\n\nI love solving complex problems and turning ideas into reliable, high-performing software. Whether it's optimizing database queries, automating CI/CD pipelines, or implementing secure authentication systems, I focus on delivering solutions that make a real impact.\n\nCurrently, I'm working on healthcare and insurance platforms, where I've helped reduce API response times by 50% and improved system reliability through containerization with Docker and Kubernetes."
+        "summary": "I'm a Java Full Stack Developer with 6+ years of experience building scalable enterprise applications. I specialize in Spring Boot, microservices, and cloud technologies like AWS and Azure.\n\nI love solving complex problems and turning ideas into reliable, high-performing software. Whether it's optimizing database queries, automating CI/CD pipelines, or implementing secure authentication systems, I focus on delivering solutions that make a real impact.\n\nCurrently, I'm a Software Developer at Foster Moore, building enterprise software solutions while continuing to apply the full stack and cloud expertise I've developed across healthcare and insurance platforms."
     },
     "skills": {
         "Languages": [
@@ -74,11 +74,25 @@
     },
     "experience": [
         {
+            "company": "Foster Moore",
+            "role": "SOFTWARE DEVELOPER",
+            "location": "ON, Canada",
+            "period": "May 2026 – Present",
+            "highlights": [
+                "Design and deploy cloud-native applications on AWS, leveraging services such as EC2, S3, RDS, and Lambda for scalable, reliable production workloads.",
+                "Build and maintain CI/CD pipelines with Jenkins and GitHub Actions to automate testing, security checks, and deployments across environments.",
+                "Containerize applications with Docker and manage orchestrated deployments on Kubernetes for improved scalability and release consistency.",
+                "Implement infrastructure automation and environment provisioning practices to streamline deployments and reduce manual operational overhead.",
+                "Monitor application and infrastructure health using CloudWatch and Splunk, improving observability and accelerating incident response.",
+                "Collaborate with cross-functional teams in an Agile environment to deliver secure, high-availability software solutions."
+            ]
+        },
+        {
             "company": "Spiral Data",
             "client": "Canada Life Insurance",
             "role": "FULL STACK JAVA DEVELOPER",
             "location": "Toronto, Canada",
-            "period": "Apr 2023 – Present",
+            "period": "Apr 2023 – May 2026",
             "highlights": [
                 "Developed and maintained scalable, distributed backend services using Java, Spring Framework, and Spring Boot in a high-availability financial environment.",
                 "Built RESTful APIs for internal systems, ensuring secure and reliable data exchange.",

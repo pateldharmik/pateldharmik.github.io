@@ -6,7 +6,7 @@ A modern, responsive portfolio website built with React and Vite, showcasing my 
 
 ## Features
 
-- 🎨 **Dual Theme** - Dark and Light mode with smooth transitions
+- 🎨 **Dual Theme** - Dark and Light mode with smooth transitions; preference saved across visits
 - ✨ **Interactive Animations** - Framer Motion powered animations
 - 🎯 **Mouse Tracking Orb** - Dynamic gradient effect following cursor
 - 📱 **Fully Responsive** - Mobile-first design

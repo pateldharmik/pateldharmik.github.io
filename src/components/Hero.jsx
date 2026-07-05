@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { motion } from 'framer-motion';
 import ParticleBackground from './ParticleBackground';
 import './Hero.css';
 import resumeData from '../data/resume.json';
@@ -12,7 +11,7 @@ const Hero = () => {
     const [typingSpeed, setTypingSpeed] = useState(150);
 
     useEffect(() => {
-        const roles = [personalInfo.role, "Full Stack Developer", "Java Expert", "Cloud Enthusiast"];
+        const roles = [personalInfo.role, "Software Developer", "Full Stack Developer", "Java Expert"];
 
         const handleTyping = () => {
             const i = loopNum % roles.length;
@@ -48,7 +47,7 @@ const Hero = () => {
                     <span className="cursor" aria-hidden="true">|</span>
                 </h2>
                 <p className="hero-desc">
-                    Based in {personalInfo.location}. I specialize in building (and occasionally designing) exceptional digital experiences. Currently, I'm focused on building accessible, human-centered products.
+                    Based in {personalInfo.location}. I specialize in building scalable enterprise applications. Currently, I'm a Software Developer at Foster Moore.
                 </p>
                 <div className="hero-btn">
                     <a href="#contact" className="btn-primary">Get In Touch</a>

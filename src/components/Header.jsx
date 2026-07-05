@@ -6,8 +6,9 @@ import './Header.css';
 const Header = () => {
   const [scrolled, setScrolled] = useState(false);
 
-  // Always initialize theme based on system preference
   const [theme, setTheme] = useState(() => {
+    const saved = localStorage.getItem('theme');
+    if (saved === 'dark' || saved === 'light') return saved;
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
     return prefersDark ? 'dark' : 'light';
   });
@@ -30,7 +31,7 @@ const Header = () => {
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    // No localStorage - always use system preference on next visit
+    localStorage.setItem('theme', theme);
   }, [theme]);
 
   const toggleTheme = () => {
