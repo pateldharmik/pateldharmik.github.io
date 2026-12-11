@@ -6,7 +6,7 @@
         "phone": "+1 (647) 937-5608",
         "location": "ON, Canada",
         "linkedin": "www.linkedin.com/in/dharmikbhaipatel",
-        "summary": "I'm a Java Full Stack Developer with 6+ years of experience building scalable enterprise applications. I specialize in Spring Boot, microservices, and cloud technologies like AWS and Azure.\n\nI love solving complex problems and turning ideas into reliable, high-performing software. Whether it's optimizing database queries, automating CI/CD pipelines, or implementing secure authentication systems, I focus on delivering solutions that make a real impact.\n\nCurrently, I'm working on healthcare and insurance platforms, where I've helped reduce API response times by 50% and improved system reliability through containerization with Docker and Kubernetes."
+        "summary": "I'm a Java Full Stack Developer with 6+ years of experience building scalable enterprise applications. I specialize in Spring Boot, microservices, and cloud technologies like AWS and Azure.\n\nI love solving complex problems and turning ideas into reliable, high-performing software. Whether it's optimizing database queries, automating CI/CD pipelines, or implementing secure authentication systems, I focus on delivering solutions that make a real impact.\n\nI'm currently a Software Developer at Foster Moore, where I build and maintain Java and Spring Boot services, improve database performance, and support production releases."
     },
     "skills": {
         "Languages": [
@@ -74,11 +74,23 @@
     },
     "experience": [
         {
+            "company": "Foster Moore",
+            "role": "SOFTWARE DEVELOPER",
+            "location": "Toronto, Canada",
+            "period": "May 2026 – Present",
+            "highlights": [
+                "Build and maintain backend microservices and REST APIs using Java 17, Spring Boot, and Hibernate.",
+                "Optimize JPA queries and database access through indexing and caching.",
+                "Contribute to Kafka-based service communication and secure APIs with Spring Security, OAuth2, and JWT.",
+                "Support Jenkins releases and troubleshoot production issues using Splunk and CloudWatch."
+            ]
+        },
+        {
             "company": "Spiral Data",
             "client": "Canada Life Insurance",
-            "role": "FULL STACK JAVA DEVELOPER",
+            "role": "SENIOR JAVA BACKEND DEVELOPER",
             "location": "Toronto, Canada",
-            "period": "Apr 2023 – Present",
+            "period": "Apr 2023 – May 2026",
             "highlights": [
                 "Developed and maintained scalable, distributed backend services using Java, Spring Framework, and Spring Boot in a high-availability financial environment.",
                 "Built RESTful APIs for internal systems, ensuring secure and reliable data exchange.",
